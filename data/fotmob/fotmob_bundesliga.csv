@@ -1926,11 +1926,11 @@ Bundesliga,2026-11-21,2026/2027,True,Schalke,VfB Stuttgart,0.0,0.0,1.83,2.46
 Bundesliga,2026-11-22,2026/2027,True,Augsburg,Mainz,3.0,1.0,4.04,1.2
 Bundesliga,2026-11-22,2026/2027,True,Werder Bremen,Hamburg,4.0,0.0,1.51,1.54
 Bundesliga,2026-11-27,2026/2027,True,Werder Bremen,Borussia M'gladbach,3.0,3.0,1.47,2.71
-Bundesliga,2026-11-28,2026/2027,False,Cologne,Elversberg,,,,
-Bundesliga,2026-11-28,2026/2027,False,Hamburg,Bayern Munich,,,,
-Bundesliga,2026-11-28,2026/2027,False,Mainz,Union Berlin,,,,
-Bundesliga,2026-11-28,2026/2027,False,Paderborn,Schalke,,,,
-Bundesliga,2026-11-28,2026/2027,False,VfB Stuttgart,Eintracht Frankfurt,,,,
+Bundesliga,2026-11-28,2026/2027,True,Cologne,Elversberg,5.0,0.0,2.88,2.16
+Bundesliga,2026-11-28,2026/2027,True,Hamburg,Bayern Munich,0.0,0.0,0.55,0.47
+Bundesliga,2026-11-28,2026/2027,True,Mainz,Union Berlin,2.0,1.0,1.63,0.65
+Bundesliga,2026-11-28,2026/2027,True,Paderborn,Schalke,8.0,1.0,4.93,1.29
+Bundesliga,2026-11-28,2026/2027,True,VfB Stuttgart,Eintracht Frankfurt,2.0,2.0,2.21,1.09
 Bundesliga,2026-11-29,2026/2027,False,SC Freiburg,RB Leipzig,,,,
 Bundesliga,2026-11-29,2026/2027,False,TSG Hoffenheim,Augsburg,,,,
 Bundesliga,2026-11-29,2026/2027,False,Borussia Dortmund,Bayer Leverkusen,,,,

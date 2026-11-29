@@ -2401,10 +2401,10 @@ Serie A,2026-11-22,2026/2027,True,Atalanta,Inter Milan,4.0,4.0,2.92,3.33
 Serie A,2026-11-23,2026/2027,True,Monza,Fiorentina,3.0,0.0,1.62,1.77
 Serie A,2026-11-27,2026/2027,True,Venezia,Bologna,0.0,0.0,1.25,0.97
 Serie A,2026-11-28,2026/2027,True,Frosinone,Parma,3.0,0.0,1.97,0.58
-Serie A,2026-11-28,2026/2027,False,Torino,Lazio,,,,
-Serie A,2026-11-28,2026/2027,False,Inter Milan,Genoa,,,,
-Serie A,2026-11-29,2026/2027,False,Udinese,Fiorentina,,,,
-Serie A,2026-11-29,2026/2027,False,Sassuolo,Napoli,,,,
+Serie A,2026-11-28,2026/2027,True,Torino,Lazio,1.0,2.0,1.1,2.43
+Serie A,2026-11-28,2026/2027,True,Inter Milan,Genoa,4.0,0.0,2.35,0.9
+Serie A,2026-11-29,2026/2027,True,Udinese,Fiorentina,1.0,0.0,0.76,0.37
+Serie A,2026-11-29,2026/2027,True,Sassuolo,Napoli,0.0,0.0,0.89,1.68
 Serie A,2026-11-29,2026/2027,False,Roma,Monza,,,,
 Serie A,2026-11-29,2026/2027,False,Como,Juventus,,,,
 Serie A,2026-11-30,2026/2027,False,Lecce,Atalanta,,,,

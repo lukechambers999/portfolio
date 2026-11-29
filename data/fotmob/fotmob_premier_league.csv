@@ -2391,14 +2391,14 @@ Premier League,2026-11-22,2026/2027,True,Hull,Brighton,2.0,0.0,1.83,2.23
 Premier League,2026-11-22,2026/2027,True,Liverpool,Man Utd,4.0,0.0,4.35,0.65
 Premier League,2026-11-23,2026/2027,True,Brentford,Everton,4.0,0.0,2.57,0.23
 Premier League,2026-11-27,2026/2027,True,Nottm Forest,Chelsea,3.0,2.0,1.36,1.19
-Premier League,2026-11-28,2026/2027,False,Leeds,Coventry,,,,
-Premier League,2026-11-28,2026/2027,False,Man Utd,Brentford,,,,
-Premier League,2026-11-28,2026/2027,False,Ipswich,Aston Villa,,,,
-Premier League,2026-11-29,2026/2027,False,Everton,Liverpool,,,,
-Premier League,2026-11-29,2026/2027,False,Brighton,Newcastle,,,,
-Premier League,2026-11-29,2026/2027,False,Crystal Palace,Hull,,,,
-Premier League,2026-11-29,2026/2027,False,Fulham,Bournemouth,,,,
-Premier League,2026-11-29,2026/2027,False,Sunderland,Tottenham,,,,
+Premier League,2026-11-28,2026/2027,True,Leeds,Coventry,3.0,0.0,2.82,0.58
+Premier League,2026-11-28,2026/2027,True,Man Utd,Brentford,0.0,4.0,2.39,2.43
+Premier League,2026-11-28,2026/2027,True,Ipswich,Aston Villa,2.0,2.0,0.83,2.21
+Premier League,2026-11-29,2026/2027,True,Everton,Liverpool,1.0,1.0,0.71,1.49
+Premier League,2026-11-29,2026/2027,True,Brighton,Newcastle,0.0,1.0,1.73,1.01
+Premier League,2026-11-29,2026/2027,True,Crystal Palace,Hull,2.0,3.0,0.82,1.21
+Premier League,2026-11-29,2026/2027,True,Fulham,Bournemouth,1.0,2.0,1.5,1.74
+Premier League,2026-11-29,2026/2027,True,Sunderland,Tottenham,0.0,2.0,0.63,1.52
 Premier League,2026-11-29,2026/2027,False,Arsenal,Man City,,,,
 Premier League,2026-12-01,2026/2027,False,Coventry,Ipswich,,,,
 Premier League,2026-12-02,2026/2027,False,Chelsea,Crystal Palace,,,,
