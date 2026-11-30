@@ -118,37 +118,37 @@
   "Date": "2026-12-02",
   "Home": "Bournemouth",
   "Away": "Brighton",
-  "home_att": 1.5252,
-  "home_def": 1.4116,
-  "away_att": 1.7002,
-  "away_def": 1.3237,
-  "def_avg": 1.4889,
-  "HA": 0.109221,
+  "home_att": 1.5247,
+  "home_def": 1.4043,
+  "away_att": 1.7229,
+  "away_def": 1.3118,
+  "def_avg": 1.4905,
+  "HA": 0.109177,
   "rho": -0.042024,
   "steps": [
    {
     "step": "Ratings only",
-    "home_goals": 1.356,
-    "away_goals": 1.612,
-    "home": 0.3224,
-    "draw": 0.2423,
-    "away": 0.4353
+    "home_goals": 1.3419,
+    "away_goals": 1.6232,
+    "home": 0.317,
+    "draw": 0.242,
+    "away": 0.441
    },
    {
     "step": "+ Home advantage",
-    "home_goals": 1.518,
-    "away_goals": 1.4499,
-    "home": 0.3929,
-    "draw": 0.2443,
-    "away": 0.3628
+    "home_goals": 1.5038,
+    "away_goals": 1.4613,
+    "home": 0.3871,
+    "draw": 0.2446,
+    "away": 0.3683
    },
    {
     "step": "+ Draw factor",
-    "home_goals": 1.518,
-    "away_goals": 1.4499,
-    "home": 0.3881,
-    "draw": 0.2539,
-    "away": 0.358
+    "home_goals": 1.5038,
+    "away_goals": 1.4613,
+    "home": 0.3823,
+    "draw": 0.2541,
+    "away": 0.3636
    }
   ]
  }
